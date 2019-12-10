@@ -1,1 +1,0 @@
-[FS Notes](https://github.com/surprise777/notes/blob/master/FS.wiki)
